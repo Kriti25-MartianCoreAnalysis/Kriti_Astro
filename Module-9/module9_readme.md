@@ -2,7 +2,7 @@
 
 ## Overview
 
-Module 8 utilizes a Physics-Informed Neural Network (PINN) to model seismic wave propagation within Mars' interior. The network is trained using seismic data, with physics-based constraints enforced via the wave propagation equations. This approach incorporates both traditional neural network capabilities and physical principles of seismic wave behavior, such as P-wave and S-wave equations, to predict velocity profiles in Mars' crust and mantle.
+Module 9 utilizes a Physics-Informed Neural Network (PINN) to model seismic wave propagation within Mars' interior. The network is trained using seismic data, with physics-based constraints enforced via the wave propagation equations. This approach incorporates both traditional neural network capabilities and physical principles of seismic wave behavior, such as P-wave and S-wave equations, to predict velocity profiles in Mars' crust and mantle.
 
 ## Tech Stack
 
